@@ -1,0 +1,80 @@
+:root {
+  --bg: #f6efe3;
+  --surface: rgba(255, 249, 240, 0.8);
+  --line: rgba(93, 67, 31, 0.16);
+  --text-strong: #2f2315;
+  --text-soft: #6f6456;
+  --accent: #df702a;
+  --accent-strong: #9e4c1b;
+  --teal: #31857a;
+  --heading: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  --sans: 'BIZ UDPGothic', 'Yu Gothic UI', 'Meiryo', sans-serif;
+
+  color: var(--text-strong);
+  background:
+    radial-gradient(circle at top left, rgba(223, 112, 42, 0.18), transparent 24%),
+    radial-gradient(circle at 85% 10%, rgba(49, 133, 122, 0.16), transparent 20%),
+    linear-gradient(180deg, #faf4ea 0%, #f6efe3 44%, #eadfcf 100%);
+  font: 16px/1.6 var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  color: var(--text-strong);
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.3rem);
+  margin: 10px 0 18px;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+}
+
+p {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+}
